@@ -1,0 +1,31 @@
+.navigation-bar{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.navigation-bar li{
+    margin: 0 20px;
+}
+.navigation-bar li a{
+    text-decoration: none;
+    color: white;
+}
+.body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* mobile-view */
+.mobile-menu{
+    list-style: none;
+
+}
+.mobile-menu li{
+    margin-top: 10px;
+
+}
+.mobile-menu a{
+    text-decoration: none;
+    font: size 1.4rem;
+    color: white;
+
+}

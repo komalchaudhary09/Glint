@@ -1,0 +1,24 @@
+.work{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+
+}
+.love{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.over{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+ 
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

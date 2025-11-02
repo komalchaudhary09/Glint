@@ -1,0 +1,26 @@
+.hello{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.glint{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.p{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+
+@keyframes fadeUp {
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+}
+

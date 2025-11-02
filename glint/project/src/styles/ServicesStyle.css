@@ -1,0 +1,46 @@
+.what{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out  forwards;
+}
+.we{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.brand{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.icon{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.p{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.illustration{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.marketing{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.web{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+.pack{
+    opacity: 0;
+    animation: fadeUp 2s ease-in-out forwards;
+}
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
